@@ -2,6 +2,8 @@
 
 Controle de peças de conjuntos LEGO: mostra o que falta em cada conjunto e gera a lista para comprar. Roda todo no navegador, sem servidor e sem cadastro.
 
+**[Abrir a demonstração](https://viniciuscamposmedeiros.github.io/brick-check/)** e clicar em "Ver exemplo". Não precisa de chave nem de cadastro.
+
 ![Coleção com o progresso de cada conjunto](docs/colecao.jpg)
 
 ## O que faz
