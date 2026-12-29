@@ -1,0 +1,5 @@
+# Backups contem a chave da API
+brick-check-backup*.json
+
+.vscode/
+.claude/

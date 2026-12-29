@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brick Check</title>
+  <meta name="description" content="Controle de peças dos seus conjuntos LEGO usando a API do Rebrickable.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e3120b'/%3E%3Ccircle cx='10.5' cy='10.5' r='4.5' fill='%23fff'/%3E%3Ccircle cx='21.5' cy='10.5' r='4.5' fill='%23fff'/%3E%3Ccircle cx='10.5' cy='21.5' r='4.5' fill='%23fff'/%3E%3Ccircle cx='21.5' cy='21.5' r='4.5' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#/" aria-label="Brick Check — início">
+        <svg class="brand-logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><circle cx="10.5" cy="10.5" r="4.5" fill="#fff"/><circle cx="21.5" cy="10.5" r="4.5" fill="#fff"/><circle cx="10.5" cy="21.5" r="4.5" fill="#fff"/><circle cx="21.5" cy="21.5" r="4.5" fill="#fff"/></svg>
+        <span>Brick Check</span>
+      </a>
+      <nav class="nav" id="nav"></nav>
+      <div class="topbar-actions" id="topbar-actions"></div>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1"></main>
+
+  <div id="modal-root"></div>
+  <div id="toasts" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
